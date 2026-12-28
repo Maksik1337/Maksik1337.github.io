@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d0a">
+<title>Maksik1337 — Портфолио разработчика</title>
+<style>
+:root{color-scheme:dark;--bg:#080d0a;--panel:#0d1510;--line:#1c3827;--green:#61ff91;--muted:#91a99a;--white:#dcebe1;--yellow:#e6d477}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#163222 0%,transparent 55%),var(--bg);color:var(--white);font:15px/1.7 ui-monospace,SFMono-Regular,Consolas,monospace;min-height:100vh;padding:28px 16px}
+main{width:min(920px,100%);margin:0 auto}.window{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgba(8,15,10,.96);box-shadow:0 20px 80px #0009}
+.top{display:flex;align-items:center;gap:8px;padding:13px 17px;background:#111b14;border-bottom:1px solid var(--line);color:var(--muted);font-size:12px}
+.dot{width:9px;height:9px;border-radius:50%;background:#405b49}.path{margin-left:auto}
+.content{padding:clamp(20px,5vw,44px)}.green{color:var(--green)}.muted{color:var(--muted)}.yellow{color:var(--yellow)}
+h1{font-size:clamp(26px,5vw,42px);line-height:1.2;margin:8px 0 10px;letter-spacing:-1.5px}
+h2{font-size:17px;color:var(--green);font-weight:600;margin:34px 0 12px}
+p{margin:8px 0}.intro{margin-bottom:26px}.prompt{color:var(--green)}.prompt:before{content:"visitor@portfolio:~$ ";color:#75bd8c}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:12px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:16px;min-width:0}
+.card h3{margin:0 0 8px;font-size:15px;color:var(--white);overflow-wrap:anywhere}
+.status{font-size:12px;margin:10px 0;color:var(--yellow)}.online{color:var(--green)}
+a{color:var(--green);text-decoration:none}a:hover{text-decoration:underline}
+.links{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px}
+.command{display:flex;gap:9px;align-items:center;margin-top:25px;border-top:1px dashed var(--line);padding-top:18px}
+input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--white);font:inherit}
+button{background:#102719;border:1px solid #28583a;color:var(--green);padding:8px 13px;border-radius:6px;font:inherit;cursor:pointer}
+#output{white-space:pre-wrap;color:var(--muted);min-height:25px;margin-top:12px}
+footer{padding:16px 20px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:520px){body{padding:12px 8px}.content{padding:20px 16px}.top{padding:11px}.path{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="window">
+  <div class="top"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="path">/home/visitor/portfolio</span><span>bash</span></div>
+  <div class="content">
+    <div class="intro">
+      <div class="prompt">whoami</div>
+      <h1><span class="green">Maksik1337</span> <span class="muted">/ разработчик</span></h1>
+      <p>Я занимаюсь разработкой программных решений и Telegram-ботов. В работе уделяю внимание логике приложений, обработке данных и практической реализации поставленных задач.</p>
+      <p class="green">Опыт программирования — 5 лет</p>
+    </div>
+
+    <div class="prompt">projects --list</div>
+    <h2>~/projects</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Jarvis_RP_AI_bot</h3>
+        <p class="muted">Telegram-бот</p>
+        <div class="status">● Временно не работает</div>
+        <a href="https://t.me/Jarvis_RP_AI_bot" target="_blank" rel="noopener">Открыть проект ↗</a>
+      </article>
+      <article class="card">
+        <h3>FanCASE_Of_bot</h3>
+        <p class="muted">Telegram-бот</p>
+        <div class="status">● Временно не работает</div>
+        <a href="https://t.me/FanCASE_Of_bot" target="_blank" rel="noopener">Открыть проект ↗</a>
+      </article>
+      <article class="card">
+        <h3>parRCE_bot</h3>
+        <p class="muted">Telegram-бот для работы с расписанием</p>
+        <div class="status online">● Работает</div>
+        <a href="https://t.me/parRCE_bot" target="_blank" rel="noopener">Открыть проект ↗</a>
+      </article>
+    </div>
+
+    <h2>~/about</h2>
+    <p>Я начал изучать программирование около пяти лет назад. За это время работал над собственными проектами, в том числе Telegram-ботами. Мне интересны разработка серверной логики, взаимодействие с базами данных, автоматизация процессов и оптимизация производительности.</p>
+    <p>В своих проектах я самостоятельно прорабатываю структуру, реализую функциональность, проверяю работу отдельных компонентов и исправляю возникающие ошибки.</p>
+
+    <h2>~/technology</h2>
+    <div class="links"><span>Python</span><span>JavaScript</span><span>SQL / базы данных</span><span>Telegram Bot API</span></div>
+
+    <h2>~/contact</h2>
+    <p>Для связи и ознакомления с другими работами:</p>
+    <div class="links">
+      <a href="https://github.com/Maksik1337" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://t.me/Maksik1337" target="_blank" rel="noopener">Telegram ↗</a>
+    </div>
+
+    <div class="command">
+      <span class="green">visitor@portfolio:~$</span>
+      <input id="cmd" aria-label="Команда терминала" placeholder="Введите help и нажмите Enter" autocomplete="off">
+      <button id="run">Выполнить</button>
+    </div>
+    <div id="output" aria-live="polite"></div>
+  </div>
+  <footer><span>© <span id="year"></span> Maksik1337</span><span>Портфолио разработчика</span></footer>
+</div>
+</main>
+<script>
+const out=document.getElementById('output'),cmd=document.getElementById('cmd');
+const commands={
+ help:'Доступные команды: help, about, projects, technology, contact, clear',
+ about:'Я занимаюсь программированием 5 лет. Основное направление — разработка программных решений и Telegram-ботов.',
+ projects:'Jarvis_RP_AI_bot — временно не работает\\nFanCASE_Of_bot — временно не работает\\nparRCE_bot — работает',
+ technology:'Python · JavaScript · SQL / базы данных · Telegram Bot API',
+ contact:'GitHub: github.com/Maksik1337\\nTelegram: @Maksik1337',
+ clear:''
+};
+function run(){const c=cmd.value.trim().toLowerCase();out.textContent=commands[c]??('Команда не найдена: '+c+'. Введите help.');cmd.value=''}
+document.getElementById('run').addEventListener('click',run);
+cmd.addEventListener('keydown',e=>{if(e.key==='Enter')run()});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
